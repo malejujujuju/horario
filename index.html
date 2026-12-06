@@ -47,7 +47,7 @@ function generar(){
 }
 function mostrar(){
  const visor=document.getElementById('visor');
- if(!horarios.length){visor.innerHTML='<p class="error">No se encontraron combinaciones sin cruces para esta selección.</p>';return;}
+ if(!horarios.length){visor.innerHTML='<p class="error">No hay combinación sin cruces, te jodiste jsjsj pendej@.</p>';return;}
  const h=horarios[actual];
  let out=`<div class="toolbar"><button onclick="ant()" ${actual===0?'disabled':''}>Anterior</button><button onclick="sig()" ${actual===horarios.length-1?'disabled':''}>Siguiente</button><b>Horario ${actual+1} de ${horarios.length}</b></div><div class="tablewrap"><table><thead><tr><th>Hora</th>${dias.map(d=>`<th>${d}</th>`).join('')}</tr></thead><tbody>`;
  for(let hora=7;hora<18;hora++){
